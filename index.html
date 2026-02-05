@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Define charset and viewport for proper rendering -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumios Tarayıcı - Profesyonel Web Deneyimi</title>
+    <!-- Link to the stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Preconnect to Google Fonts for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Import 'Inter' font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="logo">
+            <i class="fa-solid fa-cat"></i> <span>Lumios</span>
+        </div>
+        <div class="nav-links">
+            <a href="#features">Özellikler</a>
+            <a href="#privacy">Gizlilik</a>
+        </div>
+        <a href="https://github.com/KULLANICI_ADINIZ/REPO_ADINIZ/releases/download/v1.0.0/Lumios.Browser.Setup.1.0.0.exe" class="btn-primary" download>
+            <i class="fa-solid fa-download"></i> İndir
+        </a>
+    </nav>
+
+    <!-- Hero Section: Main introduction and call to action -->
+    <section class="hero">
+        <canvas id="hero-particles"></canvas>
+        <div class="hero-content">
+            <h1>Sessiz Hızı<br>Deneyimleyin.</h1>
+            <p>Lumios Tarayıcı, hızlı, güvenli ve dikkat dağıtmayan bir web deneyimi sunar. Hassasiyete ve şıklığa önem
+                veren profesyoneller için tasarlandı.</p>
+            <a href="./Lumios Browser Setup 1.0.0.exe" class="btn-primary" download>
+                <i class="fa-brands fa-windows"></i> Windows için İndir
+            </a>
+            <p style="margin-top: 1rem; font-size: 0.8rem; opacity: 0.5;">v1.0.0 | Windows 10/11</p>
+        </div>
+        <div class="hero-visual">
+            <div class="cat-glow"></div>
+            <!-- This image will be generated -->
+            <img src="hero_device.png" alt="Lumios Browser Interface" class="hero-img">
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stat-item">
+            <span class="stat-symbol">∞</span>
+            <span class="stat-label">İndirme</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number" data-target="0.1">0</span>s
+            <span class="stat-label">Yükleme Hızı</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number" data-target="100">0</span>%
+            <span class="stat-label">Gizlilik</span>
+        </div>
+    </section>
+
+    <!-- Features Section: Highlighting key selling points -->
+    <section id="features" class="features">
+        <div class="section-header">
+            <h2>Neden Lumios?</h2>
+            <p>Performans ve gizlilik için tasarlandı.</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fa-solid fa-bolt feature-icon"></i>
+                <h3>Şimşek Hızında</h3>
+                <p>Optimize edilmiş çekirdek motor, sayfaların anında yüklenmesini sağlar.</p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fa-solid fa-shield-cat feature-icon"></i>
+                <h3>Gizli Güvenlik</h3>
+                <p>Gelişmiş izleme koruması verilerinizi meraklı gözlerden saklar.</p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fa-solid fa-palette feature-icon"></i>
+                <h3>Tasarım Gereği Karanlık</h3>
+                <p>Enerji tasarrufu sağlayan ve gözlerinizi yormayan yerleşik karanlık mod.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy Section (New) -->
+    <section id="privacy" class="privacy-section">
+        <div class="section-header">
+            <h2>Toplam Gizlilik</h2>
+            <p>Verileriniz size aittir. Nokta.</p>
+        </div>
+        <div class="privacy-container">
+            <div class="privacy-item">
+                <i class="fa-solid fa-user-secret"></i>
+                <div class="privacy-text">
+                    <h3>İzleme Yok</h3>
+                    <p>Web sitelerinin sizi takip etmesini ve profil oluşturmasını engelleriz.</p>
+                </div>
+            </div>
+            <div class="privacy-item">
+                <i class="fa-solid fa-cookie-bite"></i>
+                <div class="privacy-text">
+                    <h3>Cookie Engelleyici</h3>
+                    <p>İstenmeyen çerezleri ve reklam scriptlerini otomatik olarak temizler.</p>
+                </div>
+            </div>
+            <div class="privacy-item">
+                <i class="fa-solid fa-fingerprint"></i>
+                <div class="privacy-text">
+                    <h3>Parmak İzi Koruması</h3>
+                    <p>Cihaz özelliklerinizin benzersiz bir kimlik oluşturmasını önler.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section (New) -->
+    <section id="gallery" class="gallery-section">
+        <div class="section-header">
+            <h2>Görsel Tura Çıkın</h2>
+            <p>Geleceğin internet deneyimine yakından bakın.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="lumios_interface.png" alt="Lumios Arayüzü">
+                <div class="gallery-caption">
+                    <h3>Modern Arayüz</h3>
+                    <p>Dikkat dağıtmayan, tamamen özelleştirilebilir şık tasarım.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="lumios_privacy.png" alt="Gelişmiş Gizlilik">
+                <div class="gallery-caption">
+                    <h3>Demir Gibi Koruma</h3>
+                    <p>Dijital kalkanınız sizi her türlü tehdide karşı korur.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="lumios_speed.png" alt="Işık Hızı">
+                <div class="gallery-caption">
+                    <h3>Sınır Tanımayan Hız</h3>
+                    <p>Web sayfaları arasında beklemeden gezinmenin keyfini çıkarın.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="section-header">
+            <h2>Sıkça Sorulan Sorular</h2>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question">Lumios ücretsiz mi? <i class="fa-solid fa-chevron-down"></i></button>
+                <div class="faq-answer">
+                    <p>Evet, Lumios tamamen ücretsizdir ve her zaman öyle kalacaktır.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Verilerim güvende mi? <i class="fa-solid fa-chevron-down"></i></button>
+                <div class="faq-answer">
+                    <p>Kesinlikle. Hiçbir verinizi sunucularımızda saklamıyoruz. Her şey cihazınızda kalır.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Diğer tarayıcılardan yer imlerimi aktarabilir miyim? <i
+                        class="fa-solid fa-chevron-down"></i></button>
+                <div class="faq-answer">
+                    <p>Evet, kurulum sırasında Chrome, Edge veya Firefox'tan verilerinizi kolayca aktarabilirsiniz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download / Call to Action Section -->
+    <section class="download-section">
+        <div class="download-box">
+            <h2>Yükseltmeye Hazır mısınız?</h2>
+            <p style="margin: 1.5rem 0; color: #ccc;">Daha temiz bir internete geçen binlerce kullanıcıya katılın.</p>
+            <a href="./Lumios Browser Setup 1.0.0.exe" class="btn-primary"
+                style="font-size: 1.2rem; padding: 1rem 3rem;" download>
+                Kurulumu İndir
+            </a>
+            <div class="download-info">
+                Dosya: Lumios Browser Setup 1.0.0.exe<br>
+                Boyut: ~73 MB
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Lumios Browser. Tüm hakları saklıdır.</p>
+        <button id="play-game-btn" class="footer-link">Sıkıldın mı? Kedi Yakala! 🐱</button>
+    </footer>
+
+    <!-- Game Modal -->
+    <div id="game-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Kedi Yakalamace</h2>
+            <div class="score-board">Skor: <span id="game-score">0</span></div>
+            <canvas id="snake-canvas" width="400" height="400"></canvas>
+            <p class="game-controls">Sepeti yönetmek için Yön Tuşlarını veya Fareyi kullan!</p>
+            <button id="start-game-btn" class="btn-primary">Başlat</button>
+        </div>
+    </div>
+
+    <!-- Simple script for interactions -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>
